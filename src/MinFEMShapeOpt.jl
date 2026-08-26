@@ -1,12 +1,12 @@
 """
-    FluidOptimization
+    MinFEMShapeOpt
 
 A minimalistic Shape Optimization Toolbox for MinFEM.jl.
 
 This package imports the following packages:
 $(IMPORTS)
 """
-module FluidOptimization
+module MinFEMShapeOpt
 
 using PLaplace, MinFEMFlow, MinFEM
 using LinearAlgebra, Printf, SparseArrays, Statistics, Dates
