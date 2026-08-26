@@ -1,0 +1,12 @@
+*.vtu
+*.txt
+*.png
+*.svg
+*.pdf
+
+**/Manifest.toml
+
+docs/build/
+!docs/src/assets/**
+
+**/results/
