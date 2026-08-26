@@ -6,7 +6,8 @@
 This toolbox provides a minimalistic approach to the shape optimization
 of obstacles in Stokes flow using FEM. 
 It is an application of the minimalistic FEM Library [MinFEM.jl](https://minfem.github.io/MinFEM.jl/stable/),
-where the flow is solved by the extension [MinFEMFlow.jl](https://minfem.github.io/MinFEMFlow.jl/stable/).
+where the flow is solved by the module [MinFEMFlow.jl](https://minfem.github.io/MinFEMFlow.jl/stable/)
+and p-harmonic extension problems are solved via [PLaplace.jl](https://hwyschka.github.io/PLaplace.jl/stable/).
 
 The toolbox provides two different approaches based on the necessary geometric constraints:
 
