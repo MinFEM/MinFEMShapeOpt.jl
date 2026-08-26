@@ -25,10 +25,9 @@ makedocs(
     sitename = "MinFEMShapeOpt.jl",
     authors = "Henrik Wyschka",
     format = FORMAT,
-    pages = PAGES,
-    remotes = nothing
+    pages = PAGES
 )
 
-#deploydocs(
-#    repo = "github.com/MinFEM/MinFEMShapeOpt.jl.git"
-#)
+deploydocs(
+    repo = "github.com/MinFEM/MinFEMShapeOpt.jl.git"
+)
